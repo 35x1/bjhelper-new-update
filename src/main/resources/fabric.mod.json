@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "bjhelper",
+  "version": "1.0.0",
+  "name": "BJ Helper",
+  "description": "Counts blackjack map-art cards and shows WIN / LOSE / BUST.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.bjhelper.BJHelper"] },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
